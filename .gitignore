@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+.env*.local
+.env
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# Originaux d images (hors build)
+assets-source/
+/.next-build/
+
+# Originaux client (photos brutes, métadonnées possibles)
+assets-client/
+*tiktokx*.jpeg

@@ -1,0 +1,155 @@
+{
+  "facade-showroom-21x9": {
+    "base": "/images/a-propos/facade-showroom-general-first-group-nuit",
+    "widths": [
+      640,
+      1024,
+      1600,
+      2400,
+      2801
+    ],
+    "width": 2801,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAcAA4BaJZQCdAD7jzocKwAA/vLoc7g6z8usASqEs/7KaTZ6d0fb4mGhfIKsmqNQdgAA"
+  },
+  "facade-showroom-3x2": {
+    "base": "/images/contact/facade-showroom-general-first-group-nuit",
+    "widths": [
+      640,
+      1024,
+      1600,
+      1800
+    ],
+    "width": 1800,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJYwCdAC7HIxkzCAA/vWx48LS2dAbG5Gc37YxAvLMlnaIQchDDRPFdV5h8VTDAcT/8H/gpiKEHW341LfqRPcMAAA="
+  },
+  "installation-raccordement-4x5": {
+    "base": "/images/realisations/installation-perkins-20kva-techniciens-raccordement",
+    "widths": [
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAQBACdASoQABQAPu1iqU2ppaOiMAgBMB2JZgCdMoACjeZBxnfUNLNEkAD+xgPurD7kuMNo1VuUgKRK95LZGGlG+AXfptVFwzX58e/eT3b3BLt4AknNRQ92tpr8w2dP64qLlZN3eBaGLBSFwEyJ6kSRSOMM9fbZbkBPjfUnR0ik1TLZU3wzuB/1JlZOLU4/wa0GqZokLmHgPb31R1EN1Fm96AxQAA=="
+  },
+  "installation-raccordement-3x2": {
+    "base": "/images/services/installation-perkins-20kva-techniciens-raccordement",
+    "widths": [
+      640,
+      1024,
+      1600,
+      1800
+    ],
+    "width": 1800,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAsAA4BaJQBOgMXDubzct0AA/sYGHEqY9FkGCw+JEpzeQEOz/OG4+pT1AIJ3UrbYTX98YZoMUUaGOb7AWPSa9yl7KoHPcQSXYkDlOPo6A8FXY2snbxrb+KjAAA=="
+  },
+  "installation-controle-4x5": {
+    "base": "/images/realisations/installation-perkins-20kva-techniciens-controle",
+    "widths": [
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACQBACdASoQABQAPu1iqU2ppaOiMAgBMB2JbACdDiAGsBSACl/y2zs4u2fL4kAA/uc5ugdTAdun1Q3gO+CKpGCgfMryrzQjozzkVuHJnQ0KtgxdpSlKWaFdGahfOjQQiPhmOi5KE5tShmzhWDtXYI/Sh46DA9QtoWYnLtQAERLfTEtdgpQM7sZJBfbokZC6yRT/iZUAZaEHJWDlMiqAWAAA"
+  },
+  "installation-controle-3x2": {
+    "base": "/images/energie/installation-perkins-20kva-techniciens-controle",
+    "widths": [
+      640,
+      1024,
+      1600,
+      1800
+    ],
+    "width": 1800,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQAgCdASoQAAsAA4BaJbACdAYvX2hf6C/rpgAA/rI9mJA28O+cwzmE2C8IR79rClzEAOHsWwBzKHuYxeLyRjsnZWtQOH/NZFmhLI6YioktmJXMs2cyXmHWJTCOcngA"
+  },
+  "sp20-pose-4x3": {
+    "base": "/images/produits/installation-perkins-20kva-sp20-groupe-pose",
+    "widths": [
+      640,
+      1024,
+      1600
+    ],
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAwAA4BaJZwC7AELxRX+8AD+lcM+2VGooNGZqfKqRNnV8YFaUBVlvstw6AARUA5J/1P/XqLauqCSJvOp7VK7yAAAAA=="
+  },
+  "sp20-pose-4x5": {
+    "base": "/images/realisations/installation-perkins-20kva-sp20-groupe-pose",
+    "widths": [
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwAwCdASoQABQAPu1kqU2ppaOiMAgBMB2JYwAAWvOHrgvYm/oP8AD+Usew2Owczz6FiWvj+0mwHcZmf4d4WbO0MpiKpPoxPOK8k5TT433at+jqlSgBfwOAzNLU7JoAAAA="
+  },
+  "livraison-9x16": {
+    "base": "/images/realisations/livraison-groupes-camion-grue",
+    "widths": [
+      640,
+      1024
+    ],
+    "width": 1024,
+    "height": 1820,
+    "blurDataURL": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdMoACAqf1C0ZRh9sY0k7GDLAAAP2ZeqXK7+56jdh+z8mDHmbLqZ2/AZLwHj0MKuaqnRJbggsXiTUz/o+MllPiu9pfKeiMcy8FI756k2rF7SfxcBQkBsp+sFJL6BEVUwmc13bSMQ5y9cwOnigKPUZaD2fhF9Q/W1G4Kw80b8X7/5yyBSf0v8VKxWaxtNODOFmad6BddGU+WDr/QsAA"
+  },
+  "livraison-4x5": {
+    "base": "/images/services/livraison-groupes-camion-grue",
+    "widths": [
+      640,
+      1024
+    ],
+    "width": 1024,
+    "height": 1280,
+    "blurDataURL": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBACdASoQABQAPu1iqU2ppaOiMAgBMB2JbACdABxDYTrQNc5AZkXxwACbgdn6flnegfDTfKCzbV+qmpXDyfF0oCSKyCwY2zgbrmEASscFD4pqQXzKJ2w5IUkimK661k2OgXBWV2YkiImMgzkmfEQu5awnqY9+JfwwcMSN1sTDOnsqAzDTgAAA"
+  },
+  "promo-precommande-affiche": {
+    "base": "/images/actualites/promo-precommande-2026-affiche-portrait",
+    "widths": [
+      640,
+      905
+    ],
+    "width": 905,
+    "height": 1280,
+    "blurDataURL": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAAAQBQCdASoQABcAPu1iqU2ppaOiMAgBMB2JbACdMoR156qytUWuQ3yP37iKr+rgulEgAP7n4Or32z9+KAT3fk4mES35EDe4G/Qn/YdOvBvPrh1UZbUm2oKmbCLWsYcU+Mdi5GuPVCRfZHV9nRirrwJi/dxkfHx+V7jU/xXv5fbqf8ATdTOPnH5xn92JAlai+hvbgMUyi50yGN5fzE8h3WX+DXy8TLHu7b/8DqJvxQ/mjn4SjZHMz12NVhH/pGfAHKFpJKWYKejxEAAA"
+  },
+  "promo-precommande-banniere": {
+    "base": "/images/actualites/promo-precommande-2026-banniere-large",
+    "widths": [
+      640,
+      1024,
+      1280
+    ],
+    "width": 1280,
+    "height": 640,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwAgCdASoQAAgAA4BaJbACdAYvXvQcrfI1oAD+6GB5vmqrI45xcb8BAlISMUawFtBiWxY25Z3HRaR5nOu5AqcYonPxvSgXD47mxflQb/VFBH7o1jFXLFs3ZeXREVeSw3kfIAAA"
+  },
+  "promo-precommande-paysage": {
+    "base": "/images/actualites/promo-precommande-2026-affiche-paysage",
+    "widths": [
+      640,
+      1024,
+      1280
+    ],
+    "width": 1280,
+    "height": 959,
+    "blurDataURL": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABQAgCdASoQAAwAA4BaJbACdAYrnv784bfyihAA/uCmsAnB3sUB6yEaFq8Eqe9KmKEMbpDzRhfSiwNOnFeA8T6IfVT+SVNd651p+6ja2SbfascgNVoN7WoeAdlUgvNhORw93i3rMonyChsXZLNg5L5qAAA="
+  },
+  "generateur-placeholder": {
+    "base": "/images/produits/generateur-placeholder",
+    "widths": [
+      640,
+      1024,
+      1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAwAA4BaJaQAAuQoHKToAAD+9w6TLFL9poig7AdQwwdUi4UNLlflIj2+3WGC450yhWXIzbxkHMIA"
+  }
+}
